@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dịch vụ tư vấn tài chính</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <nav>
+          <div class="brand">
+            <img src="img/ảnh1.jpg" alt="logo" />
+          </div>
+          <h1>Dịch vụ tư vấn tài chính</h1>
+          <div class="muted">Đầu tư • Thuế • Kế hoạch tài chính</div>
+          <div>
+            <div class="navlinks">
+              <a href="#home">Trang chủ</a>
+              <a href="#services">Dịch vụ</a>
+              <a href="#blog">Blog</a>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <main class="container">
+      <section id="home" class="hero">
+        <div class="hero-left">
+          <h2>
+            Giải pháp tài chính cá nhân & doanh nghiệp - rõ ràng, hiệu quả
+          </h2>
+          <p class="muted">
+            Chúng tôi cung cấp tư vấn đầu tư, tối ưu thuế và lập kế hoạch tài
+            chính phù hợp mục tiêu của bạn. Bắt đầu với buổi tư vấn miễn phí 30
+            phút
+          </p>
+          <div class="cta">
+            <a href="#contact" class="btn">Đặt lịch tư vấn </a>
+            <a href="#services" class="btn ghost">Xem dịch vụ</a>
+          </div>
+        </div>
+        <div class="card" style="margin-top: 16px">
+          <strong>Điểm nổi bật</strong>
+          <ul class="muted" style="margin: 8px 0 0; padding-left: 18px">
+            <li>Gói đầu tư cá nhân & doanh nghiệp ( phân tích rủi ro)</li>
+            <li>Tư vấn thuê & tối ưu chi phí</li>
+            <li>Case study thực tế và cam kết minh bạch</li>
+          </ul>
+        </div>
+        <aside>
+          <div class="card">
+            <h3>Đặt lịch nhanh</h3>
+            <form id="quickform" onsubmit="return handleQuickForm(event)">
+              <label>Số điện thoại / Emal</label>
+              <input type="text" id="qcontact" required />
+              <label>Quan tâm</label>
+              <select id="qtopic">
+                <option>Đầu tư</option>
+                <option>Lập kế hoạch tài chính</option>
+                <option>Khác</option>
+              </select>
+              <button class="btn" style="width: 100%; margin-top: 12px">
+                Gửi
+              </button>
+              <div class="note">
+                Chúng tôi sẽ liên hệ lại trong vòng 24 giờ làm việc.
+              </div>
+            </form>
+          </div>
+        </aside>
+      </section>
+
+      <section id="services" style="margin-top: 26px">
+        <h2>Trang dịch vụ</h2>
+        <p class="muted">
+          Chi tiết các gói: đầu tư, thuế, và case study minh họa hiệu quả chúng
+          tôi đạt được.
+        </p>
+
+        <div class="services">
+          <div class="card service">
+            <h3>Gói A — Cá nhân</h3>
+            <div class="muted">
+              Phân tích mục tiêu, khẩu vị rủi ro, đề xuất danh mục đầu tư.
+            </div>
+            <p style="margin-top: 8px">
+              <strong>Giá:</strong> Tùy theo gói (từ 1,000,000 VND)
+            </p>
+            <a
+              href="#contact"
+              class="btn"
+              style="margin-top: 8px; display: inline-block"
+              >Đăng ký</a
+            >
+          </div>
+          <div class="card service">
+            <h3>Gói B — Doanh nghiệp</h3>
+            <div class="muted">
+              Tối ưu cơ cấu vốn, lập kế hoạch thuế, quản trị tài chính.
+            </div>
+            <p style="margin-top: 8px"><strong>Giá:</strong> Thỏa thuận</p>
+            <a
+              href="#contact"
+              class="btn"
+              style="margin-top: 8px; display: inline-block"
+              >Liên hệ</a
+            >
+          </div>
+
+          <div class="card service">
+            <h3>Gói Thuế</h3>
+            <div class="muted">
+              Kiểm toán thuế, hoàn thuế, tối ưu hóa chi phí.
+            </div>
+            <p style="margin-top: 8px">
+              <strong>Case study:</strong> Giảm 18% chi phí thuế cho KH X.
+            </p>
+            <a
+              href="#contact"
+              class="btn"
+              style="margin-top: 8px; display: inline-block"
+              >Tư vấn</a>
+          </div>
+        </div>
+      </section>
+      <section id="testimonials" style="margin-top:26px">
+<h2>Testimonial</h2>
+<div class="testimonials">
+<div class="card">
+<p><strong>A. Nguyễn — CEO</strong></p>
+<p class="muted">"Tư vấn rõ ràng, giúp doanh nghiệp tối ưu chi phí và mở rộng đầu tư hiệu quả."</p>
+</div>
+<div class="card">
+<p><strong>B. Lan — Cá nhân</strong></p>
+<p class="muted">"Danh mục đầu tư phù hợp, minh bạch và có lộ trình rủi ro rõ ràng."</p>
+</div>
+</div>
+</section>
+<section id="blog" style="margin-top:26px">
+<h2>Trang blog</h2>
+<p class="muted">Bài viết tài chính, công cụ tính toán, newsletter.</p>
+<div class="blog-list">
+<div class="card">
+<h4>5 bước lập kế hoạch tài chính cá nhân</h4>
+<p class="muted">Tóm tắt ngắn: Xác định mục tiêu, ngân sách, đầu tư phù hợp.</p>
+<a class="muted" href="#">Đọc tiếp →</a>
+</div>
+<div class="card">
+<h4>Case study: Tối ưu thuế cho doanh nghiệp vừa</h4>
+<p class="muted">Chi tiết cách tối ưu và lợi ích đạt được.</p>
+<a class="muted" href="#">Đọc tiếp →</a>
+</div>
+</div>
+</section>
+<section id="contact" style="margin-top:26px">
+<h2>Form tư vấn miễn phí</h2>
+<div class="card">
+<form id="contactForm" onsubmit="return handleContact(event)">
+<label>Họ và tên</label>
+<input id="name" required>
+<label>Email hoặc SĐT</label>
+<input id="contactinfo" required>
+<label>Chọn dịch vụ quan tâm</label>
+<select id="service">
+<option>Đầu tư</option>
+<option>Thuế</option>
+<option>Quản trị doanh nghiệp</option>
+<option>Khác</option>
+</select>
+<label>Nội dung/ghi chú</label>
+<textarea id="note" rows="4"></textarea>
+<button class="btn" style="margin-top:12px">Gửi yêu cầu</button>
+<div id="result" class="note" role="status"></div>
+</form>
+</div>
+</section>
+<footer>
+<div class="muted">© 2025 Dịch vụ tư vấn tài chính — Địa chỉ: Hà Nội • Email: ynhitran1903gmail.com</div>
+<div class="footer-container">
+<div>
+<h3>FinancePro Advisory</h3>
+<p>Giải pháp tư vấn tài chính chuyên nghiệp cho cá nhân và doanh nghiệp.</p>
+<ul>
+<li>📍 Phố Xốm, Hà Nội</li>
+<li>📞 0369232007</li>
+<li>✉️ ynhitran1903@gmail.com</li>
+</ul>
+</div>
+<div>
+<h4>Liên kết nhanh</h4>
+<ul>
+<li><a href="#">Trang chủ</a></li>
+<li><a href="#">Giới thiệu</a></li>
+<li><a href="#">Dịch vụ</a></li>
+<li><a href="#">Blog</a></li>
+<li><a href="#">Liên hệ</a></li>
+</ul>
+</div>
+<div>
+<h4>Dịch vụ</h4>
+<ul>
+<li>Tư vấn đầu tư</li>
+<li>Quản lý tài sản</li>
+<li>Tư vấn thuế</li>
+<li>Phân tích tài chính</li>
+</ul>
+</div>
+<div class="newsletter">
+<h4>Đăng ký nhận tin</h4>
+<input type="email" placeholder="Nhập email của bạn">
+<button>Đăng ký</button>
+</div>
+</div>
+<video src=""></video>
+<div class="footer-bottom">
+© 2025 FinancePro Advisory — All rights reserved.
+</div>
+</footer>
+</script>
+  </body>
+</html>
